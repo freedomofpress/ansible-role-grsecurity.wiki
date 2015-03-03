@@ -34,6 +34,7 @@ on the online and offine servers.
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get dist-upgrade
+sudo reboot  # to use the upgraded kernel from dist-upgrade
 ```
 
 ## Install dependencies on the offline server
